@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0B2B5C;
+  --color-brand-teal: #1D9E75;
+  --color-brand-teal-hover: #188A66;
+  --color-brand-gray-light: #F7F7F7;
+  --color-brand-gray-warm: #FAF9F7;
+  --color-brand-navy-dark: #091F3E;
+  
+  --font-serif: Georgia, serif;
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #333333;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  color: var(--color-brand-navy);
+}
